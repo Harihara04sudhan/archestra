@@ -702,7 +702,7 @@ export function ModelSelector({
   // If loading, show loading state
   if (isLoading) {
     return (
-      <PromptInputButton disabled>
+      <PromptInputButton disabled size="sm" className="text-xs">
         <Loader2 className="size-4 animate-spin" />
         <ModelSelectorName>Loading models...</ModelSelectorName>
       </PromptInputButton>
@@ -712,7 +712,7 @@ export function ModelSelector({
   // If no providers configured, show disabled state
   if (availableProviders.length === 0) {
     return (
-      <PromptInputButton disabled>
+      <PromptInputButton disabled size="sm" className="text-xs">
         <ModelSelectorName>No models available</ModelSelectorName>
       </PromptInputButton>
     );

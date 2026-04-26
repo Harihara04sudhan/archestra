@@ -128,7 +128,7 @@ export function MultiSelect({
       <PopoverContent className="w-full p-0" align="start">
         {searchable && (
           <div className="flex items-center border-b px-3 pb-2 pt-3">
-            <Search className="mr-2 h-4 w-4 shrink-0 opacity-50" />
+            <Search className="h-4 w-4 shrink-0 opacity-50" />
             <input
               placeholder="Search..."
               value={searchQuery}

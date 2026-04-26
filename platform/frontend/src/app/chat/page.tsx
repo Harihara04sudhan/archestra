@@ -1485,13 +1485,13 @@ export function ChatPageContent({
                   : "You don't have permission to create agents"
               }
             >
-              <Plus className="mr-2 h-4 w-4" />
+              <Plus className="h-4 w-4" />
               Create Agent
             </ButtonWithTooltip>
           ) : (
             <Button asChild>
               <Link href="/agents?create=true">
-                <Plus className="mr-2 h-4 w-4" />
+                <Plus className="h-4 w-4" />
                 Create Agent
               </Link>
             </Button>
@@ -1798,7 +1798,7 @@ export function ChatPageContent({
                 <div className="sticky bottom-0 bg-background border-t p-4">
                   <div className="max-w-4xl mx-auto space-y-3">
                     <div className="relative">
-                      <div className="border-input dark:bg-input/30 relative flex w-full flex-col rounded-md border shadow-xs opacity-30 blur-[3px] pointer-events-none select-none">
+                      <div className="border-input dark:bg-input/30 relative flex w-full flex-col rounded-md border opacity-30 blur-[3px] pointer-events-none select-none">
                         <div className="px-4 py-5 min-h-[120px]">
                           <span className="text-sm text-muted-foreground">
                             Type a message...

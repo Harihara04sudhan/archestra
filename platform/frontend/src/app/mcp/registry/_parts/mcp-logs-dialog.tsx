@@ -564,7 +564,7 @@ export function McpLogsContent({
                     onClick={scrollToBottom}
                     className="bg-blue-50 border-blue-200 text-blue-700 hover:bg-blue-100"
                   >
-                    <ArrowDown className="mr-2 h-3 w-3" />
+                    <ArrowDown className="h-3 w-3" />
                     Scroll to Bottom
                   </Button>
                 )}

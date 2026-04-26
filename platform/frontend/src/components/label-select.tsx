@@ -104,7 +104,7 @@ export function LabelSelect({
       </PopoverTrigger>
       <PopoverContent className="w-[260px] p-0" align="start">
         <div className="flex items-center border-b px-3 py-2">
-          <Search className="mr-2 h-4 w-4 shrink-0 opacity-50" />
+          <Search className="h-4 w-4 shrink-0 opacity-50" />
           <input
             placeholder="Search keys..."
             value={keySearch}
@@ -183,7 +183,7 @@ export function LabelKeyRowBase({
         sideOffset={4}
       >
         <div className="flex items-center border-b px-3 py-2">
-          <Search className="mr-2 h-4 w-4 shrink-0 opacity-50" />
+          <Search className="h-4 w-4 shrink-0 opacity-50" />
           <input
             placeholder="Search values..."
             value={search}

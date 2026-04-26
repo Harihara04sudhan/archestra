@@ -315,7 +315,7 @@ export function ShareConversationDialog({
           onClick={handleCopyLinkAndClose}
           disabled={isPending || !hasVisibleShareLink || !shareLink}
         >
-          <Link className="mr-2 h-4 w-4" />
+          <Link className="h-4 w-4" />
           Copy Link
         </Button>
       </DialogStickyFooter>

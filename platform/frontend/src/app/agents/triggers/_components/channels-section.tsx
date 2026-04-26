@@ -820,7 +820,7 @@ function BulkAssignButton({
                     setOpen(false);
                   }}
                 >
-                  <X className="mr-2 h-4 w-4 text-muted-foreground" />
+                  <X className="h-4 w-4 text-muted-foreground" />
                   <span className="text-muted-foreground">Unassign</span>
                 </CommandItem>
                 <Divider className="my-1" />
@@ -833,7 +833,7 @@ function BulkAssignButton({
                       setOpen(false);
                     }}
                   >
-                    <Bot className="mr-2 h-4 w-4" />
+                    <Bot className="h-4 w-4" />
                     <span className="truncate">{agent.name}</span>
                     <AgentBadge type={agent.scope} />
                   </CommandItem>
@@ -934,7 +934,7 @@ function AgentPicker({
                       setOpen(false);
                     }}
                   >
-                    <X className="mr-2 h-4 w-4 text-muted-foreground" />
+                    <X className="h-4 w-4 text-muted-foreground" />
                     <span className="text-muted-foreground">Unassign</span>
                   </CommandItem>
                   <Divider className="my-1" />
@@ -949,7 +949,7 @@ function AgentPicker({
                     setOpen(false);
                   }}
                 >
-                  <Bot className="mr-2 h-4 w-4" />
+                  <Bot className="h-4 w-4" />
                   <span className="truncate">{agent.name}</span>
                   <AgentBadge type={agent.scope} className="ml-auto" />
                   {assignedAgent?.id === agent.id && (

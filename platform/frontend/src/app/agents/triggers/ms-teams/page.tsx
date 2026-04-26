@@ -114,7 +114,7 @@ export default function MsTeamsPage() {
                 {configuredAppName}'s webhook must be reachable from the
                 Internet
               </span>
-              <span className="text-muted-foreground text-xs">
+              <span className="text-muted-foreground text-sm">
                 The webhook endpoint{" "}
                 <code className="bg-muted px-1 py-0.5 rounded text-xs">
                   POST {`${publicBaseUrl}/api/webhooks/chatops/ms-teams`}

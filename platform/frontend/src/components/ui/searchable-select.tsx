@@ -96,8 +96,8 @@ export function SearchableSelect({
           disabled={disabled}
           className={cn(
             multiline
-              ? "border-input h-auto min-h-9 w-[200px] justify-between bg-transparent py-2 font-normal shadow-xs hover:bg-transparent hover:text-foreground"
-              : "border-input h-9 w-[200px] justify-between bg-transparent font-normal shadow-xs hover:bg-transparent hover:text-foreground",
+              ? "border-input h-auto min-h-9 w-[200px] justify-between bg-transparent py-2 font-normal hover:bg-transparent hover:text-foreground"
+              : "border-input h-9 w-[200px] justify-between bg-transparent font-normal hover:bg-transparent hover:text-foreground",
             !value && "text-muted-foreground",
             className,
           )}
@@ -122,9 +122,7 @@ export function SearchableSelect({
         avoidCollisions={contentAvoidCollisions}
       >
         <div className="flex items-center border-b px-3 py-2">
-          {showSearchIcon && (
-            <Search className="mr-2 h-4 w-4 shrink-0 opacity-50" />
-          )}
+          {showSearchIcon && <Search className="h-4 w-4 shrink-0 opacity-50" />}
           <input
             placeholder={searchPlaceholder}
             value={searchQuery}

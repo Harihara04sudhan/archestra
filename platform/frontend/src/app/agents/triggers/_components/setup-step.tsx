@@ -27,20 +27,20 @@ export function SetupStep({
       <CardHeader className="px-4 gap-0">
         <div
           className={cn(
-            "flex items-center justify-between gap-4",
+            "flex items-start justify-between gap-4",
             children && "pb-2 border-b",
           )}
         >
           <CardTitle>
-            <div className="flex items-center gap-4">
+            <div className="flex items-start gap-4">
               {done ? (
-                <CheckCircle2 className="size-5 shrink-0 text-green-500" />
+                <CheckCircle2 className="size-5 shrink-0 text-green-500 mt-0.5" />
               ) : (
-                <Circle className="text-muted-foreground size-5 shrink-0" />
+                <Circle className="text-muted-foreground size-5 shrink-0 mt-0.5" />
               )}
               <div className="flex flex-col gap-1">
                 <div className="font-medium text-sm">{title}</div>
-                <div className="text-muted-foreground text-xs font-normal">
+                <div className="text-muted-foreground text-sm font-normal">
                   {description}
                 </div>
               </div>
@@ -72,7 +72,7 @@ export function SetupStep({
         </div>
       </CardHeader>
       {children && (
-        <CardContent className="text-xs text-muted-foreground px-4 mt-2">
+        <CardContent className="text-sm text-muted-foreground px-4 mt-2">
           {children}
         </CardContent>
       )}

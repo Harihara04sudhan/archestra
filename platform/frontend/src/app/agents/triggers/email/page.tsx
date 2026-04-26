@@ -195,7 +195,7 @@ export default function EmailPage() {
                   disabled={renewMutation.isPending}
                 >
                   {renewMutation.isPending && (
-                    <RefreshCw className="mr-2 h-4 w-4 animate-spin" />
+                    <RefreshCw className="h-4 w-4 animate-spin" />
                   )}
                   Renew subscription
                 </PermissionButton>
@@ -206,9 +206,9 @@ export default function EmailPage() {
                   disabled={deleteMutation.isPending}
                 >
                   {deleteMutation.isPending && (
-                    <RefreshCw className="mr-2 h-4 w-4 animate-spin" />
+                    <RefreshCw className="h-4 w-4 animate-spin" />
                   )}
-                  <Trash2 className="mr-2 h-4 w-4" />
+                  <Trash2 className="h-4 w-4" />
                   Delete subscription
                 </PermissionButton>
               </div>

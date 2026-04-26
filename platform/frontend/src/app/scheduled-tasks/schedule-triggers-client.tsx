@@ -1086,7 +1086,7 @@ function ScheduleTriggerCreateButton({
           : "You need access to at least one internal agent to create a schedule."
       }
     >
-      <Plus className="mr-2 h-4 w-4" />
+      <Plus className="h-4 w-4" />
       {children}
     </PermissionButton>
   );
@@ -1386,9 +1386,7 @@ function ScheduleTriggerFormDialog({
               type="submit"
               disabled={isSaving || !isFormValid}
             >
-              {isSaving && (
-                <Loader2 className="mr-2 h-3.5 w-3.5 animate-spin" />
-              )}
+              {isSaving && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
               {isEditing ? "Save changes" : "Create"}
             </PermissionButton>
           </DialogStickyFooter>

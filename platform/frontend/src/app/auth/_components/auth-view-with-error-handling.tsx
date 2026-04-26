@@ -430,7 +430,7 @@ export function AuthViewWithErrorHandling({
                   rel="noopener noreferrer"
                   className="inline-flex items-center"
                 >
-                  <ExternalLink className="mr-2 h-3 w-3" />
+                  <ExternalLink className="h-3 w-3" />
                   Report on GitHub
                 </a>
               </Button>
